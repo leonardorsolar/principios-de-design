@@ -33,3 +33,7 @@ class UserRepositoryV {
 
 const userRepo = new UserRepositoryV();
 userRepo.saveUser("João");
+
+
+//npx ts-node src/dependency-inversion-violation.ts
+//npx tsx src/dependency-inversion-violation.ts
